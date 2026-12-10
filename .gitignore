@@ -1,0 +1,21 @@
+# Java
+*.class
+
+# Archivos compilados
+build/
+dist/
+target/
+
+# Eclipse / Spring Tools
+.metadata/
+.settings/
+.springBeans
+
+# IntelliJ
+.idea/
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
