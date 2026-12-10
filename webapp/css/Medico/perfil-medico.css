@@ -1,0 +1,39 @@
+@charset "UTF-8";
+
+		*{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Segoe UI',sans-serif;background:#f0f4f8;display:flex;min-height:100vh;}
+        .sidebar{width:280px;background:linear-gradient(180deg,#059669,#10b981);color:white;display:flex;flex-direction:column;padding:1.5rem 0;position:fixed;height:100vh;overflow-y:auto;z-index:1000;}
+        .sb-profile{display:flex;align-items:center;gap:1rem;padding:1.5rem;background:rgba(255,255,255,.15);margin:0 1rem 2rem;border-radius:12px;border-left:4px solid #fbbf24;}
+        .sb-avatar{width:50px;height:50px;background:linear-gradient(135deg,#fbbf24,#f59e0b);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:1.2rem;}
+        .sb-name{font-weight:700;font-size:.95rem;} .sb-role{font-size:.8rem;color:#a7f3d0;}
+        .sb-section-label{padding:.75rem 1.5rem .3rem;font-size:.72rem;font-weight:700;text-transform:uppercase;color:#a7f3d0;letter-spacing:1px;}
+        .sb-item{display:flex;align-items:center;gap:.75rem;padding:.85rem 1.5rem;color:#d1fae5;text-decoration:none;transition:all .25s;border-left:3px solid transparent;font-size:.9rem;}
+        .sb-item:hover,.sb-item.active{background:rgba(255,255,255,.15);border-left-color:#fbbf24;color:#fff;padding-left:1.8rem;}
+        .sb-divider{height:1px;background:rgba(255,255,255,.15);margin:.5rem 1.5rem;}
+        .sb-logout{margin-top:auto;padding:1.5rem;}
+        .sb-logout button{width:100%;padding:.8rem;background:linear-gradient(135deg,#ef4444,#dc2626);color:white;border:none;border-radius:8px;font-weight:600;cursor:pointer;}
+        .main{margin-left:280px;flex:1;padding:2rem;}
+        .page-header{margin-bottom:2rem;}
+        .page-header h1{font-size:1.6rem;color:#1e293b;font-weight:700;}
+        .profile-card{background:white;border-radius:14px;box-shadow:0 2px 15px rgba(0,0,0,.08);overflow:hidden;max-width:600px;}
+        .profile-banner{background:linear-gradient(135deg,#059669,#10b981);padding:2rem;display:flex;align-items:center;gap:1.5rem;}
+        .profile-avatar{width:80px;height:80px;background:rgba(255,255,255,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:bold;color:white;border:3px solid rgba(255,255,255,.5);}
+        .profile-info h2{color:white;font-size:1.3rem;margin-bottom:.25rem;}
+        .profile-info p{color:#a7f3d0;font-size:.9rem;}
+        .profile-body{padding:2rem;}
+        .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.5rem;}
+        .form-group{display:flex;flex-direction:column;gap:.4rem;}
+        .form-group.full{grid-column:1/-1;}
+        .form-group label{font-size:.82rem;font-weight:700;color:#059669;text-transform:uppercase;letter-spacing:.5px;}
+        .form-group input{padding:.75rem 1rem;border:2px solid #e2e8f0;border-radius:8px;font-size:.9rem;outline:none;transition:border .2s;}
+        .form-group input:focus{border-color:#10b981;}
+        .form-group input:disabled{background:#f8fafc;color:#64748b;}
+        .section-title{font-size:.95rem;font-weight:700;color:#1e293b;margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid #d1fae5;}
+        .btn-save{padding:.8rem 2rem;background:linear-gradient(135deg,#059669,#10b981);color:white;border:none;border-radius:8px;font-weight:600;cursor:pointer;font-size:.95rem;transition:all .25s;}
+        .btn-save:hover{transform:translateY(-1px);box-shadow:0 4px 15px rgba(5,150,105,.4);}
+
+        .password-card{margin-top:1.5rem;padding-top:1.5rem;border-top:2px solid #ede9fe;}
+        .btn-password{padding:.75rem 1.4rem;background:#334155;color:white;border:none;border-radius:8px;font-weight:600;cursor:pointer;font-size:.9rem;margin-top:.5rem;transition:all .25s;}
+        .btn-password:hover{background:#1e293b;transform:translateY(-1px);}
+        .password-box{display:none;margin-top:1rem;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:1rem;}
+        .password-note{font-size:.82rem;color:#64748b;margin-bottom:1rem;line-height:1.4;}

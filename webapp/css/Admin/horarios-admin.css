@@ -1,0 +1,227 @@
+.horarios-topbar {
+    align-items: flex-start;
+}
+
+.horarios-grid {
+    display: grid;
+    grid-template-columns: 390px 1fr;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.horario-card {
+    background: white;
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 15px rgba(0,0,0,.08);
+}
+
+.horario-form-card {
+    border-top: 4px solid #06b6d4;
+}
+
+.horario-table-card {
+    border-top: 4px solid #0ea5e9;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form-group select,
+.form-group input[type="date"],
+.form-group input[type="time"] {
+    padding: .75rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: .9rem;
+    outline: none;
+    background: white;
+}
+
+.form-group select:focus,
+.form-group input[type="date"]:focus,
+.form-group input[type="time"]:focus {
+    border-color: #06b6d4;
+}
+
+.form-actions-horario {
+    display: flex;
+    justify-content: flex-end;
+    gap: .75rem;
+    margin-top: 1.25rem;
+}
+
+.btn-cyan {
+    background: #06b6d4;
+    color: white;
+}
+
+.btn-cyan:hover {
+    background: #0891b2;
+}
+
+.btn-light {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.btn-light:hover {
+    background: #e2e8f0;
+}
+
+.table-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.horarios-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+.horarios-table thead {
+    background: #f8fafc;
+}
+
+.horarios-table th {
+    text-align: left;
+    padding: .9rem;
+    color: #475569;
+    font-size: .78rem;
+    text-transform: uppercase;
+    letter-spacing: .45px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.horarios-table td {
+    padding: .9rem;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: .9rem;
+    vertical-align: middle;
+}
+
+.horarios-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.doctor-name {
+    font-weight: 800;
+    color: #1e293b;
+}
+
+.doctor-id {
+    color: #64748b;
+    font-size: .8rem;
+    margin-top: .15rem;
+}
+
+.badge-horario {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .35rem .65rem;
+    border-radius: 999px;
+    font-size: .78rem;
+    font-weight: 800;
+}
+
+.badge-fecha {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.badge-hora {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.row-actions {
+    display: flex;
+    gap: .45rem;
+    flex-wrap: wrap;
+}
+
+.btn-mini {
+    border: none;
+    border-radius: 8px;
+    color: white;
+    padding: .52rem .7rem;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: .78rem;
+}
+
+.btn-edit {
+    background: #f59e0b;
+}
+
+.btn-edit:hover {
+    background: #d97706;
+}
+
+.btn-delete {
+    background: #ef4444;
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+}
+
+.empty-state {
+    text-align: center;
+    color: #64748b;
+    padding: 2.5rem .8rem;
+}
+
+.empty-state i {
+    font-size: 2.3rem;
+    display: block;
+    margin-bottom: .7rem;
+    color: #94a3b8;
+}
+
+@media (max-width: 1050px) {
+    .horarios-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions-horario,
+    .table-card-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-actions-horario .btn-action,
+    .table-card-header .btn-action {
+        width: 100%;
+        text-align: center;
+    }
+}
